@@ -1,0 +1,63 @@
+.result-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  background-color: #f9fafb;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.section-title {
+  margin: 0 0 10px 0;
+  color: #1f2937;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.summary-text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #374151;
+}
+
+.key-points-list {
+  margin: 0;
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.key-point-item {
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #374151;
+}
+
+.sentiment-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+  text-transform: capitalize;
+  font-size: 0.95rem;
+}
+
+.sentiment-positive {
+  background-color: #22c55e;
+}
+
+.sentiment-negative {
+  background-color: #ef4444;
+}
+
+.sentiment-neutral {
+  background-color: #eab308;
+}
